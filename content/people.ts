@@ -13,9 +13,9 @@ export type Person = {
 };
 
 export const people: Person[] = [
-  { id: "person1", name: "Richard", token: "RJZiIt5s" },
-  { id: "person2", name: "Taster Two", token: "AXba1atX" },
-  { id: "person3", name: "Taster Three", token: "nK0BIPIi" },
-  { id: "person4", name: "Taster Four", token: "Oijo0QXr" },
-  { id: "person5", name: "Taster Five", token: "kSs1bMlb" },
+  { id: "dot", name: "Dot", token: "AXba1atX" },
+  { id: "jimbo", name: "Jimbo", token: "nK0BIPIi" },
+  { id: "charlie", name: "Charlie", token: "Oijo0QXr" },
+  { id: "dom", name: "Dom", token: "kSs1bMlb" },
+  { id: "richard", name: "Richard", token: "RJZiIt5s" },
 ];
