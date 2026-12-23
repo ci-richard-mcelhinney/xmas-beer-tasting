@@ -3,7 +3,7 @@ name: Blackhearts Birra
 brewery: Blackhearts & Sparrows (Melbourne)
 style: Italian Lager
 abv: 4.6
-image: /beers/beer-2.svg
+image: /beers/birra.jpg
 ---
 
 *Malto bene!* Blackhearts & Sparrows is a Melbourne bottle shop, and this Italian-style lager was its very first house beer, made to its own recipe. Think of it as their take on a Peroni Red.
