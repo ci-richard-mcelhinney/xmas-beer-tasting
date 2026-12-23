@@ -2,7 +2,8 @@
 name: Blackhearts Biru Rice Lager
 brewery: Blackhearts & Sparrows (Melbourne)
 style: Japanese-style Rice Lager
-image: /beers/beer-3.svg
+abv: 4.0
+image: /beers/biru.jpg
 ---
 
 *"As pure as snow."* Biru (ビール) is Japanese for beer, and this is Blackhearts & Sparrows' take on a super-crisp Japanese-style rice lager, brewed right here in Melbourne. In their words: *"Dry, bright and fresh as first powder – it's oishii, baby!"*
