@@ -3,7 +3,7 @@ name: Rattenhund Classic Pilsner
 brewery: Hop Nation Brewing Co. (Footscray, VIC)
 style: Pilsner
 abv: 4.8
-image: /beers/beer-1.svg
+image: /beers/rattenhund.jpg
 ---
 
 We're starting with a classic: a Czech-style pilsner from Footscray, and an award winner. It took gold at the 2023 AIBAs and was voted the #1 pilsner in the GABS Hottest 100 several years running.
