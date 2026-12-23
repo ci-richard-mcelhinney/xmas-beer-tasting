@@ -22,3 +22,5 @@ It's made with floor-malted Bohemian pilsner malt, then fermented long and cold 
 
 ## Try this
 Notice the bitterness at the end of each sip. Does it make you want another sip? (Correct answer: yes.)
+
+*Richard: yes, this is a lager. No, you can't skip to beer 4. Three to go. Be brave.*
