@@ -18,15 +18,41 @@ export type AllRatings = Record<string, Record<number, number>>;
 
 const HASH_KEY = "xmas-beer-tasting:ratings";
 
-const redisUrl =
-  process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
-const redisToken =
-  process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
+/**
+ * Finds an env var by suffix, so it still works if the Vercel integration was
+ * connected with a custom prefix (e.g. STORAGE_KV_REST_API_URL).
+ */
+function envBySuffix(...suffixes: string[]) {
+  for (const suffix of suffixes) {
+    if (process.env[suffix]) return process.env[suffix];
+    const key = Object.keys(process.env).find((k) => k.endsWith(`_${suffix}`));
+    if (key && process.env[key]) return process.env[key];
+  }
+  return undefined;
+}
+
+const redisUrl = envBySuffix("KV_REST_API_URL", "UPSTASH_REDIS_REST_URL");
+const redisToken = envBySuffix("KV_REST_API_TOKEN", "UPSTASH_REDIS_REST_TOKEN");
 
 const redis =
   redisUrl && redisToken
     ? new Redis({ url: redisUrl, token: redisToken })
     : null;
+
+/** For the host page: is the ratings storage set up and reachable? */
+export async function storageStatus(): Promise<
+  "redis" | "local" | "missing" | "unreachable"
+> {
+  if (redis) {
+    try {
+      await redis.ping();
+      return "redis";
+    } catch {
+      return "unreachable";
+    }
+  }
+  return process.env.VERCEL ? "missing" : "local";
+}
 
 if (!redis && process.env.VERCEL) {
   console.error(
