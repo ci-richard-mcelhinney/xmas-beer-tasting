@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<rect width="600" height="600" fill="#123524"/>
+<g fill="#ffffff" opacity=".35"><circle cx="80" cy="90" r="5"/><circle cx="520" cy="140" r="4"/><circle cx="150" cy="460" r="3"/><circle cx="470" cy="500" r="5"/><circle cx="60" cy="300" r="3"/><circle cx="545" cy="330" r="3"/><circle cx="300" cy="50" r="4"/></g>
+<path d="M200 150 L400 150 L380 520 Q378 540 358 540 L242 540 Q222 540 220 520 Z" fill="#e0a526"/>
+<path d="M196 112 Q230 84 270 104 Q300 78 334 102 Q372 84 404 112 L404 160 L196 160 Z" fill="#fbf6ea"/>
+<path d="M200 112 L400 112 L380 520 Q378 540 358 540 L242 540 Q222 540 220 520 Z" fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="6"/>
+<rect x="232" y="190" width="14" height="300" rx="7" fill="#ffffff" opacity=".18"/>
+<text x="300" y="380" text-anchor="middle" font-family="Georgia, serif" font-size="120" font-weight="700" fill="#ffffff" opacity=".85">2</text>
+<text x="300" y="585" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#ffffff" opacity=".6">PHOTO COMING SOON</text>
+</svg>
