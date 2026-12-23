@@ -21,5 +21,3 @@ A soft malt backbone balanced by floral hops. Light-bodied and refreshing, with 
 
 ## Try this
 Compare it with the pilsner. Which one is maltier, and which is more bitter? Bonus points for answering in an Italian accent.
-
-*Richard: we can see you looking at your phone, checking how many beers are left until the IPA. Two. It's still two.*

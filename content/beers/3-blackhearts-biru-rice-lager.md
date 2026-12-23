@@ -24,5 +24,3 @@ Light-bodied, bright and bone-dry, with only gentle bitterness. It's built for r
 
 ## Try this
 Have a sip of water, then compare it with the Birra. Can you taste the difference the rice makes? If anyone says it "has notes of umami", take their glass away.
-
-*Richard: last lager, mate. We're proud of you. Someone check he's still breathing.*
